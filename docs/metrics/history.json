@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-06-05",
-    "lead_time_hours": 0.38,
-    "deployment_frequency_per_day": 0.6333,
-    "mttr_hours": null,
-    "change_failure_rate_percent": 0.0
-  },
-  {
     "date": "2026-06-06",
     "lead_time_hours": 0.38,
     "deployment_frequency_per_day": 0.6667,
@@ -1256,6 +1249,13 @@
     "date": "2026-12-04",
     "lead_time_hours": null,
     "deployment_frequency_per_day": 0.9667,
+    "mttr_hours": null,
+    "change_failure_rate_percent": 0.0
+  },
+  {
+    "date": "2026-12-05",
+    "lead_time_hours": null,
+    "deployment_frequency_per_day": 0.9333,
     "mttr_hours": null,
     "change_failure_rate_percent": 0.0
   }
