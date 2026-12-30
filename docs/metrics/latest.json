@@ -1,7 +1,7 @@
 {
   "window": {
-    "since": "2026-11-29T06:48:12Z",
-    "until": "2026-12-29T06:48:12Z",
+    "since": "2026-11-30T05:51:53Z",
+    "until": "2026-12-30T05:51:53Z",
     "days": 30
   },
   "summary": {
@@ -19,6 +19,16 @@
   "events": {
     "merged_prs": [],
     "deployments": [
+      {
+        "id": 8923992758,
+        "sha": "a06cf3d436b7bfd3e32eb5b4585d7d1d507d63a1",
+        "environment": "Production",
+        "created_at": "2026-12-29T06:48:40Z",
+        "status_state": "success",
+        "status_at": "2026-12-29T06:48:40Z",
+        "is_success": true,
+        "is_failure": false
+      },
       {
         "id": 8895756799,
         "sha": "385083622d4fa1d24f9d5e5c011b3fb7a72569b5",
@@ -298,23 +308,13 @@
         "status_at": "2026-11-30T07:42:26Z",
         "is_success": true,
         "is_failure": false
-      },
-      {
-        "id": 8141532481,
-        "sha": "5b17799b80a1d4923f5f900cf7f58680f8ba33ed",
-        "environment": "Production",
-        "created_at": "2026-11-29T06:55:36Z",
-        "status_state": "success",
-        "status_at": "2026-11-29T06:55:37Z",
-        "is_success": true,
-        "is_failure": false
       }
     ],
     "incidents": []
   },
   "meta": {
     "repo": "chaeyeong3199/AIOSS",
-    "generated_at": "2026-12-29T06:48:12Z",
+    "generated_at": "2026-12-30T05:51:53Z",
     "notes": [
       "Lead Time is approximated as first commit in merged PR to merge time.",
       "Deployment Frequency and Change Failure Rate are computed from deployment statuses in production-like environments.",
